@@ -12,10 +12,10 @@ A real-time, QR-based restaurant ordering and operations web application featuri
 ![Customer QR Menu](Screenshot%202026-12-21%20212221.png)
 
 ### Kitchen Display System (KDS)
-![Kitchen Display System](screenshots/kitchen-dashboard.png)
+![Kitchen Display System](Screenshot%202026-12-21%20212239.png)
 
-### Staff Floor & Admin Dashboards
-![Staff and Admin Dashboard](screenshots/staff-admin.png)
+### Staff Floor
+![Staff](Screenshot%202026-12-21%20212312.pngg)
 
 ---
 
