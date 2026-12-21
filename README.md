@@ -15,7 +15,11 @@ A real-time, QR-based restaurant ordering and operations web application featuri
 ![Kitchen Display System](Screenshot%202026-12-21%20212239.png)
 
 ### Staff Floor
-![Staff](Screenshot%202026-12-21%20212312.pngg)
+![Staff](Screenshot%202026-12-21%20212312.png)
+
+### Admin Dashboards
+![Admin Dashboard](Screenshot%202026-12-21%20212341.png)
+![Admin Dashboard](Screenshot%202026-12-21%20212423.png)
 
 ---
 
