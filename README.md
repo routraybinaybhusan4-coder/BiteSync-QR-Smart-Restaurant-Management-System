@@ -9,7 +9,7 @@ A real-time, QR-based restaurant ordering and operations web application featuri
 ## 📸 Screenshots
 
 ### Customer QR Menu
-![Customer QR Menu](screenshots/customer-menu.png)
+![Customer QR Menu](Screenshot 2026-12-21 212221.png)
 
 ### Kitchen Display System (KDS)
 ![Kitchen Display System](screenshots/kitchen-dashboard.png)
