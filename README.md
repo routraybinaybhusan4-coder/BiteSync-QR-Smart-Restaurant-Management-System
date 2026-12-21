@@ -53,7 +53,7 @@ A real-time, QR-based restaurant ordering and operations web application featuri
 
 1. Clone or download the repository:
    ```bash
-   git clone [https://github.com/your-username/bitesync-qr-restaurant.git](https://github.com/your-username/bitesync-qr-restaurant.git)
+   git clone [https://github.com/routraybinaybhusan4-coder/BiteSync-QR-Smart-Restaurant-Management-System/tree/main)
    ```
 2. Open `index.html` using **VS Code Live Server** (or directly in your browser).
 3. **Test Real-Time Sync:** Open the app in **two separate browser tabs** side by side—keep one on the **Customer Menu** and the other on the **Kitchen Display**. Place an order in Tab 1 and watch it appear instantly in Tab 2.
